@@ -50,15 +50,10 @@ Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who t
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
+    <td colspan="2" valign="top">
       <strong>Atidal Travel Agency Website</strong> <sub><em>(Freelance · 2025)</em></sub><br />
       Built a responsive booking frontend with clean trip browsing and reservation workflows wired to backend REST APIs.<br /><br />
       <code>React</code> · <code>JavaScript</code> · <code>REST API</code>
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/malakyasmineiscoding/mobile_backend_simple_flask">Flask API Sandbox</a></strong> <sub><em>(Learning Archive)</em></sub><br />
-      Lightweight Flask JSON API experiment serving sample news articles and categories — kept clean as an early backend milestone.<br /><br />
-      <code>Python</code> · <code>Flask</code> · <code>REST API</code>
     </td>
   </tr>
 </table>
