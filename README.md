@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://malakneedshelp.github.io/"><img src="https://img.shields.io/badge/Portfolio-191a2b?style=for-the-badge&logo=sparkles&logoColor=f2ca50&labelColor=0c0d1d" alt="Portfolio" /></a>
+  <a href="https://malakyasmineiscoding.github.io/"><img src="https://img.shields.io/badge/Portfolio-191a2b?style=for-the-badge&logo=sparkles&logoColor=f2ca50&labelColor=0c0d1d" alt="Portfolio" /></a>
   <a href="mailto:malak.yasmine.mezigheche@ensia.edu.dz"><img src="https://img.shields.io/badge/Email-191a2b?style=for-the-badge&logo=gmail&logoColor=ffb7c5&labelColor=0c0d1d" alt="Email" /></a>
-  <a href="https://malakneedshelp.github.io/Malak%20Yasmine%20Mezigheche%20CV.pdf"><img src="https://img.shields.io/badge/CV_(EN)-191a2b?style=for-the-badge&logo=readthedocs&logoColor=aacebf&labelColor=0c0d1d" alt="CV EN" /></a>
-  <a href="https://malakneedshelp.github.io/Mezigheche_MalakYasmine_CV_FR.pdf"><img src="https://img.shields.io/badge/CV_(FR)-191a2b?style=for-the-badge&logo=readthedocs&logoColor=ffe088&labelColor=0c0d1d" alt="CV FR" /></a>
+  <a href="https://malakyasmineiscoding.github.io/Malak%20Yasmine%20Mezigheche%20CV.pdf"><img src="https://img.shields.io/badge/CV_(EN)-191a2b?style=for-the-badge&logo=readthedocs&logoColor=aacebf&labelColor=0c0d1d" alt="CV EN" /></a>
+  <a href="https://malakyasmineiscoding.github.io/Mezigheche_MalakYasmine_CV_FR.pdf"><img src="https://img.shields.io/badge/CV_(FR)-191a2b?style=for-the-badge&logo=readthedocs&logoColor=ffe088&labelColor=0c0d1d" alt="CV FR" /></a>
 </p>
 
 Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who tends to follow a question down the rabbit hole. I'm drawn to the places where machine learning meets the real world: making sense of messy biological data, shipping useful software, and figuring out not just whether a model works, but *why* — reading, experimenting, breaking things, debugging, and occasionally discovering that the original question was the wrong one.
@@ -39,14 +39,26 @@ Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who t
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <strong><a href="https://github.com/malakyasmineiscoding/once-upon-a-dish">Once Upon a Dish</a></strong> <sub><em>(Interactive Web Game)</em></sub><br />
+      Storybook recipe book &amp; interactive <strong>360° WebGL cooking game</strong> spanning Disney, Ghibli, and Cartoon Network worlds, with dietary adaptations, EN/AR voiceover, and accessibility support.<br /><br />
+      <code>JavaScript</code> · <code>A-Frame</code> · <code>WebGL</code> · <code>HTML/CSS</code>
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://malakyasmineiscoding.github.io/">Interactive Portfolio</a></strong> <sub>(<a href="https://github.com/malakyasmineiscoding/malakyasmineiscoding.github.io">source</a>)</sub><br />
+      Trilingual (EN/FR/AR) site with a precompiled Tailwind stack, sliced WebP Kintsugi skills plate, lazy-loaded Three.js Nagomi koi pond Q&amp;A (Groq + Cloudflare Worker proxy), and sakura bonsai contact form.<br /><br />
+      <code>JavaScript</code> · <code>Three.js</code> · <code>Tailwind CSS</code> · <code>Cloudflare Workers</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <strong>Atidal Travel Agency Website</strong> <sub><em>(Freelance · 2025)</em></sub><br />
       Built a responsive booking frontend with clean trip browsing and reservation workflows wired to backend REST APIs.<br /><br />
       <code>React</code> · <code>JavaScript</code> · <code>REST API</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://malakneedshelp.github.io/">Interactive Portfolio</a></strong> <sub>(<a href="https://github.com/malakneedshelp/malakneedshelp.github.io">source</a>)</sub><br />
-      Trilingual (EN/FR/AR) site with a sliced Kintsugi skills plate, Three.js Nagomi koi pond Q&amp;A (Groq + Cloudflare Worker proxy), and sakura bonsai contact form.<br /><br />
-      <code>JavaScript</code> · <code>Three.js</code> · <code>Tailwind</code> · <code>Cloudflare Workers</code>
+      <strong><a href="https://github.com/malakyasmineiscoding/mobile_backend_simple_flask">Flask API Sandbox</a></strong> <sub><em>(Learning Archive)</em></sub><br />
+      Lightweight Flask JSON API experiment serving sample news articles and categories — kept clean as an early backend milestone.<br /><br />
+      <code>Python</code> · <code>Flask</code> · <code>REST API</code>
     </td>
   </tr>
 </table>
@@ -56,14 +68,14 @@ Hello! I'm **Malak** — a fourth-year AI engineering student at **ENSIA** who t
 <table width="100%">
   <tr>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/malakneedshelp/animal-communication-research">Animal Communication Research</a></strong><br />
-      Exploring what Egyptian fruit bat vocalizations reveal about social context while isolating recording confounds. Ongoing — confirmatory evaluation ahead.<br /><br />
+      <strong><a href="https://github.com/malakyasmineiscoding/animal-communication-research">Animal Communication Research</a></strong><br />
+      Comparative primate bioacoustics (<strong>Bonobo Voice</strong> &amp; <strong>Wild Geladas</strong>) — auditing context attribution vs. site/caller shortcuts under fail-closed splits. Feasibility audit complete; confirmatory modeling ahead.<br /><br />
       <code>bioacoustics</code> · <code>ML</code> · <code>experimental design</code>
     </td>
     <td width="50%" valign="top">
-      <strong><a href="https://github.com/malakneedshelp/phishing_email_detector">Phishing Email Detector</a></strong><br />
-      Random Forest classifier (<strong>98.5% accuracy</strong>, <strong>0.979 F1</strong> on 777 test emails) shipped with a Flask API and live Gmail browser extension.<br /><br />
-      <code>Python</code> · <code>Flask</code> · <code>JavaScript</code> · <code>NLP</code>
+      <strong><a href="https://github.com/malakyasmineiscoding/phishing_email_detector">Phishing Email Detector</a></strong><br />
+      End-to-end phishing email detection pipeline with interpretable lexical/URL features, scikit-learn classifier (TF-IDF + Random Forest), Flask REST API, and interactive web UI.<br /><br />
+      <code>Python</code> · <code>scikit-learn</code> · <code>Flask</code> · <code>NLP</code>
     </td>
   </tr>
   <tr>
